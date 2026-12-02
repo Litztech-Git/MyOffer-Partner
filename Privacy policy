@@ -1,0 +1,167 @@
+App name: MyOffer Partner App 
+
+LITZ Tech
+No. 65/14, Srinagar, BR Puram, Peelamedu,
+Coimbatore - 641004,
+Tamilnadu, India.
+Phone: +919042090708
+Email: surya.litztech@gmail.com
+
+What the app is
+Partner App is a Flutter and Firebase mobile app for referral partners of the MyOfferShop platform. A partner shares a personal referral code with local shop owners. When those shops join MyOfferShop and publish offers and hot deals, the partner earns a referral amount. The admin pays the partner, and the app shows every earning and every payment.
+1. Introduction
+This Privacy Policy explains how Partner App ("the App", "we", "us") collects, uses, stores and shares your information when you use the App as a referral partner of MyOfferShop. By creating an account or using the App, you agree to this policy.
+2. Information we collect
+Information you give us
+• Full name, email address and password when you sign up. The password is handled by Firebase Authentication and we cannot read it.
+• Profile photo, if you choose to upload one.
+Information created by using the App
+• A referral code generated for your account.
+• Your wallet balance, referral earnings, and payment records, including the amount, date, status and a payment proof image added by the admin.
+• Details of shops that joined using your referral code: shop name, phone number, address, shop image, and their offers and hot deals. This information is provided by the shop owners and shown to you so that you can track your earnings.
+Information from your device
+• Photos: the App reads only the image you select from your gallery for your profile photo.
+• Contacts: if you use the contact invite option, the App reads your contact names and phone numbers on your device so you can choose who to message. The App does not upload, store or share your contact list. The invite message is sent through your phone's SMS app.
+• Technical data: Firebase may process basic technical information such as device and app identifiers and IP address to provide authentication and secure access.
+3. How we use your information
+• To create and secure your account and verify your email.
+• To generate your referral code and link shops to you.
+• To calculate and show your referral earnings, wallet balance and payment history.
+• To let the admin pay you and record the payment.
+• To show your profile inside the App.
+• To send account emails such as verification and password reset.
+• To prevent fraud and misuse, and to improve the App.
+We do not sell your personal information. We do not use it for advertising.
+4. Sharing of information
+We share information only in these cases:
+• Service provider: Google Firebase (Authentication, Cloud Firestore, Cloud Storage) stores and processes data for us, under Google's terms and privacy policy.
+• MyOfferShop admin: the admin can see your name, email, referral code, earnings and payment records in order to pay you.
+• Shops: a shop that joined with your referral code is linked to your account. Your referral code may be seen by shop owners when you share it with them.
+• Legal reasons: if required by law, court order or to protect rights and safety.
+When you share your referral code through WhatsApp or SMS, the message goes through those services and is covered by their own policies.
+5. Data storage and security
+Your data is stored on Google Firebase servers. We use access rules, authentication and encrypted connections (HTTPS) to protect it. No system is completely secure, so we cannot guarantee absolute security. Please keep your password private.
+6. Data retention
+We keep your account data while your account is active. Payment and earning records may be kept for as long as needed for accounting, dispute handling and legal requirements. When you delete your account, we delete or anonymize your personal data, except records we must keep by law.
+7. Your choices and rights
+• Access and update: you can view your name, email, photo and referral code in the Profile page, and change your profile photo.
+• Reset password: use "Forgot password?" on the login page.
+• Permissions: you can allow or deny Gallery and Contacts permission in your phone settings. The App still works without Contacts, but the contact invite will not be available.
+• Delete account and data: contact us at [support email address] from your registered email, or use the Delete Account option in the App, and we will delete your account and personal data within [30] days.
+Depending on where you live, you may have extra rights such as correction, restriction, objection or data portability. Contact us to use them.
+8. Children
+The App is meant for adults aged 18 and above. We do not knowingly collect information from children. If you believe a child has given us information, contact us and we will delete it.
+9. Referral earnings and payments
+Referral amounts shown in the App are based on offers and hot deals published by referred shops, and the amount set for each post. Final payment is made by the admin and recorded in Admin Paid History. We may correct or reverse earnings that result from fake shops, self-referral, duplicate accounts or misuse.
+10. Third party links and apps
+The App can open WhatsApp, your SMS app and your browser. We are not responsible for the privacy practices of those services.
+11. Changes to this policy
+We may update this policy from time to time. We will change the effective date at the top, and notify you in the App for major changes. Continued use of the App after changes means you accept the updated policy.
+12. Detailed data inventory
+The table below lists every kind of data the App handles, why we need it, where it lives and how long we keep it. Retention periods in square brackets are placeholders to confirm before publishing.
+Data
+Examples
+Why we need it
+Where stored
+Retention
+Account identity
+Full name, email address, user ID
+Create and identify your account, send verification and reset emails
+Firebase Authentication, Cloud Firestore
+Until you delete your account
+Password
+Your password
+Sign you in
+Firebase Authentication, stored as a protected hash we cannot read
+Until you delete your account
+Profile photo
+One image you pick from your gallery
+Show your photo in the App
+Firebase Storage, link saved in Cloud Firestore
+Until you replace or delete it, or delete your account
+Referral code
+8 character code made at signup
+Link referred shops to you
+Cloud Firestore
+Until you delete your account
+Referred shop details
+Shop name, phone, address, shop image, offer and hot deal counts
+Show which shops joined through you and what you earned
+Cloud Firestore
+While the shop stays linked to you
+Shop posts
+Offer and hot deal title, type, image, date, referral amount
+Calculate your referral earnings
+Cloud Firestore
+While the shop stays linked to you
+Wallet and earnings
+Wallet balance, total earned, shops joined
+Show what you have earned and what is left to pay
+Cloud Firestore
+[7 years] for accounting
+Payment records
+Amount, date, status, payment proof image
+Show payments made to you by admin
+Cloud Firestore, Firebase Storage
+[7 years] for accounting and legal needs
+Contacts (device only)
+Names and phone numbers shown in the picker
+Let you choose who gets an invite SMS
+Stays on your phone, not uploaded
+Not stored by us
+Technical data
+App and device identifiers, IP address, error information
+Run authentication and keep the service secure
+Processed by Google Firebase
+As per Google's retention practice
+13. Legal basis for using your data
+Where the law requires a legal basis, we rely on the following.
+• Your consent: when you create an account, choose a profile photo, or allow Contacts access. You can withdraw consent at any time by deleting your account or turning off the permission.
+• Performing our service to you: to run your account, calculate referral earnings and pay you.
+• Legitimate use: to keep the App secure, prevent fraud and fake referrals, and fix problems.
+• Legal obligation: to keep payment and tax records, and to answer lawful requests from authorities.
+This policy is written to follow the Information Technology Act, 2000 of India and the Digital Personal Data Protection Act, 2023, and to reflect Google Play's User Data policy. Where other laws such as the GDPR apply to you, the rights in section 19 apply.
+14. Device permissions in detail
+• Photos and gallery: used only when you tap the camera button on your profile. The App reads the one image you pick, compresses it, and uploads it as your profile photo. It does not scan or upload any other photo.
+• Contacts: used only when you open the contact picker from the Share option. The App reads names and phone numbers on your device to show a searchable list. Nothing from your contact list is sent to our servers. When you tap a contact, your phone's SMS app opens with the invite message already written, and you decide whether to send it.
+• Internet access: needed to sign in and to load and save your data.
+• Not used: the App does not use your location, microphone, camera hardware, call logs, SMS inbox, calendar or files other than the image you pick.
+You can change any permission later in your phone's Settings, under Apps, Partner App, Permissions.
+15. Analytics, advertising and tracking
+The App does not show ads, does not use advertising IDs, and does not sell or share data for advertising. The App does not include a separate analytics or tracking library. Google Firebase may collect basic diagnostic and security information as part of running its services. If we add analytics or crash reporting later, we will update this policy before it goes live.
+16. How we protect your data
+• All traffic between the App and Firebase uses encrypted HTTPS connections.
+• Passwords are handled by Firebase Authentication and are never visible to us.
+• Email verification is required before you can reach your dashboard.
+• Firestore and Storage security rules limit each partner to their own data. Only the admin app can record payments and change wallet balances.
+• Admin access is limited to authorised staff and is used only to run the referral programme and pay partners.
+• Payment proof images and profile photos are stored in a private project bucket and are shown inside the App only to the people they belong to.
+If we find a data breach that affects your personal data, we will tell you and the authorities as required by law, without unreasonable delay.
+17. Where your data is stored
+Firebase stores data on Google Cloud servers. These servers may be in India or in other countries, depending on the region chosen for the project. By using the App you understand that your data may be processed outside your country. Google applies its own security and data protection commitments to this processing.
+18. Deleting your account
+You can ask us to delete your account at any time.
+1.  Send a deletion request from your registered email address to [support email address], or use the Delete Account option in the App once it is available.
+2.  We confirm your identity by email.
+3.  We delete your sign-in account, your partner profile, your referral code and your profile photo within [30] days.
+4.  Payment and earning records that we must keep for accounting or legal reasons are kept for the period in section 12, with your name and contact details removed where the law allows.
+5.  Shops that joined through your referral code stay with MyOfferShop. They are no longer linked to your name.
+Deleting your account is permanent. Any wallet balance that has not been paid should be claimed before you delete the account.
+19. Your rights
+You have the right to:
+• know what personal data we hold about you and get a copy;
+• correct data that is wrong or incomplete;
+• delete your data, subject to the records we must keep by law;
+• withdraw your consent at any time, which does not affect what we did before you withdrew it;
+• complain to us, and to the data protection authority in your country if you are not satisfied.
+Send requests to [support email address]. We reply within [30] days. We may ask you to confirm your identity first.
+Grievance Officer (India): [Name], [Designation], [support email address]. We acknowledge complaints within [48 hours] and resolve them within [30] days.
+20. Contact us
+LITZ Tech
+No. 65/14, Srinagar, BR Puram, Peelamedu,
+Coimbatore - 641004,
+Tamilnadu, India.
+Phone: +919042090708
+Email: surya.litztech@gmail.com
+
+
